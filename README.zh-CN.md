@@ -4,6 +4,9 @@
 
 > **描述感觉，AI 交付动画。** agentic motion layer（智能体动效层）：本地优先、对话原生的动效引擎。一句话生成动效网页和 launch 视频，然后**在跑着的页面上逐组件编辑动效** —— 4 种触发、13 个动法、弹簧缓动、完整关键帧编辑器。**8 个编码 agent 引擎 + BYOK** 随便换（Claude Code · Codex · Cursor · OpenCode · Grok Build · Hermes · Gemini · Open Design Cloud），**403 个策展动效配方**弹药充足，深度接入 **Open Design 生态**（59 套 `DESIGN.md` 品牌包 · 58 个 HyperFrames 视频模板 · 112 个 HTML 原型模板 · 2680 图标），产物随处可去：JSON · CSS · React · Lottie · MP4 · GIF · 可移植 skill。零 npm 依赖，无水印，无按次渲染收费。
 
+> [!TIP]
+> **☁️ 不想折腾本地 CLI？** 直接在浏览器使用 **[OpenDesign 云端动效工作台](https://open-design.ai/studio/motion?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=motion_anything_top_zh)** 在线生成、编辑并导出动效视频，零配置免配 Key。
+
 <p align="center">
   <img src="docs/assets/hero.jpg" alt="motion-anything —— Anything becomes motion, on your laptop。深底浅色窗口的杂志宣言风头图：HTML 组件动效工作台与视频合成器，底部数字行 —— 403 动效配方、230 可移植 skill、2680 图标、59 设计系统。" width="100%" />
 </p>
